@@ -3,9 +3,10 @@
 # VoiceDiT
 ### Dual-Condition Diffusion Transformer for Environment-Aware Speech Synthesis
 
-**ICASSP 2025** · Multimodal AI Lab, KAIST
+**ICASSP 2025**
 
 <strong>Jaemin Jung<sup>&ast;</sup></strong>, <strong>Junseok Ahn<sup>&ast;</sup></strong>, Chaeyoung Jung, Tan Dat Nguyen, Youngjoon Jang, Joon Son Chung<br>
+Multimodal AI Lab, KAIST<br>
 <sup>&ast;</sup> Equal contribution
 
 [🌐 **Project Page**](https://mm.kaist.ac.kr/projects/voicedit/) · [📄 **Paper**](https://arxiv.org/abs/2412.19259)
