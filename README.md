@@ -5,8 +5,8 @@
 
 **ICASSP 2025** · Multimodal AI Lab, KAIST
 
-Jaemin Jung<sup>*</sup>, Junseok Ahn<sup>*</sup>, Chaeyoung Jung, Tan Dat Nguyen, Youngjoon Jang, Joon Son Chung<br>
-<sup>*</sup>Equal contribution
+<strong>Jaemin Jung<sup>&ast;</sup></strong>, <strong>Junseok Ahn<sup>&ast;</sup></strong>, Chaeyoung Jung, Tan Dat Nguyen, Youngjoon Jang, Joon Son Chung<br>
+<sup>&ast;</sup> Equal contribution
 
 [🌐 **Project Page**](https://mm.kaist.ac.kr/projects/voicedit/) · [📄 **Paper**](https://arxiv.org/abs/2412.19259)
 
