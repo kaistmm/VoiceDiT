@@ -12,10 +12,7 @@
 
 </div>
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/kaistmm/VoiceDiT/main/assets/voicedit_demo_v2.mp4"><img src="assets/voicedit_demo_preview.jpg" width="800" alt="Watch the VoiceDiT demo with audio"></a><br>
-  <a href="https://raw.githubusercontent.com/kaistmm/VoiceDiT/main/assets/voicedit_demo_v2.mp4">▶ Watch the demo with sound · 27 seconds</a>
-</p>
+https://github.com/user-attachments/assets/8ed220d0-ba12-408d-b7c3-2b50c46f8b1e
 
 ## Overview
 
