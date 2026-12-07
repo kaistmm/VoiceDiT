@@ -8,7 +8,7 @@
 Jaemin Jung<sup>*</sup>, Junseok Ahn<sup>*</sup>, Chaeyoung Jung, Tan Dat Nguyen, Youngjoon Jang, Joon Son Chung<br>
 <sup>*</sup>Equal contribution
 
-[**Listen to demos**](https://mm.kaist.ac.kr/projects/voicedit/) · [**Read the paper**](https://arxiv.org/abs/2412.19259) · [**Inference**](#inference) · [**Citation**](#citation)
+[🌐 **Project Page**](https://mm.kaist.ac.kr/projects/voicedit/) · [📄 **Paper**](https://arxiv.org/abs/2412.19259)
 
 </div>
 
