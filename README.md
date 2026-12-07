@@ -81,3 +81,16 @@ This work would not have been possible without the following repositories:
 [audioldm_eval](https://github.com/haoheliu/audioldm_eval)
 
 [AudioLDM2](https://github.com/haoheliu/AudioLDM2)
+
+## Citation
+
+```bibtex
+@inproceedings{jung2025voicedit,
+  title={Voicedit: Dual-condition diffusion transformer for environment-aware speech synthesis},
+  author={Jung, Jaemin and Ahn, Junseok and Jung, Chaeyoung and Nguyen, Tan Dat and Jang, Youngjoon and Chung, Joon Son},
+  booktitle={ICASSP 2025-2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages={1--5},
+  year={2025},
+  organization={IEEE}
+}
+```
