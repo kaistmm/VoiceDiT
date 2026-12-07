@@ -12,6 +12,11 @@ Jaemin Jung<sup>*</sup>, Junseok Ahn<sup>*</sup>, Chaeyoung Jung, Tan Dat Nguyen
 
 </div>
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/kaistmm/VoiceDiT/main/assets/voicedit_demo_v2.mp4"><img src="assets/voicedit_demo_preview.jpg" width="800" alt="Watch the VoiceDiT demo with audio"></a><br>
+  <a href="https://raw.githubusercontent.com/kaistmm/VoiceDiT/main/assets/voicedit_demo_v2.mp4">▶ Watch the demo with sound · 27 seconds</a>
+</p>
+
 ## Overview
 
 VoiceDiT takes two prompts. The **content prompt** gives the words to speak. The **environment prompt** describes the acoustic setting through text, a reference recording, or an image. Listen to how the same spoken line sounds with two different environments below.
